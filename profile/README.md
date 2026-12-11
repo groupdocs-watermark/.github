@@ -18,7 +18,7 @@
 ## Latest Watermark News & Updates
 * **NEW:** [GroupDocs.Watermark for Python via .NET 26.10](https://pypi.org/project/groupdocs-watermark-net/) on PyPI: engine 26.9 with the .NET 10 runtime embedded, Python 3.5 - 3.14 on Windows, Linux and macOS (Intel and Apple Silicon), and Python callbacks for page previews and logging. [Release notes](https://releases.groupdocs.com/watermark/python-net/release-notes/).
 * Published [GroupDocs.Watermark 26.9](https://www.nuget.org/packages/GroupDocs.Watermark/) for .NET on NuGet: evaluation mode now allows searching, editing and removing watermarks and adding more than one per document, and PDF image-artifact search is fixed.
-* Released [GroupDocs.Watermark.Mcp 26.9](https://www.nuget.org/packages/GroupDocs.Watermark.Mcp): an MCP server that lets AI agents add, find and remove watermarks **locally**. [Get started](https://docs.groupdocs.com/watermark/mcp/).
+* Released [GroupDocs.Watermark.Mcp 26.9](https://www.nuget.org/packages/GroupDocs.Watermark.Mcp): an MCP server that lets AI agents add, find and remove watermarks **locally**. [Get started](https://products.groupdocs.com/watermark/mcp/).
 
 ## Supported Platforms & Repository Groups
 
@@ -109,7 +109,7 @@ dnx GroupDocs.Watermark.Mcp --yes
 > "Add a diagonal CONFIDENTIAL watermark to every PDF in my contracts folder."
 > "Find the old draft watermarks in report.docx and remove them."
 
-[MCP documentation](https://docs.groupdocs.com/watermark/mcp/) | [NuGet](https://www.nuget.org/packages/GroupDocs.Watermark.Mcp) | [Docker](https://github.com/orgs/groupdocs-watermark/packages/container/package/watermark-net-mcp) | [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-watermark/groupdocs-watermark-mcp)
+[Product page](https://products.groupdocs.com/watermark/mcp/) | [MCP documentation](https://docs.groupdocs.com/watermark/mcp/) | [NuGet](https://www.nuget.org/packages/GroupDocs.Watermark.Mcp) | [Docker](https://github.com/orgs/groupdocs-watermark/packages/container/package/watermark-net-mcp) | [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-watermark/groupdocs-watermark-mcp) | [All GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/)
 
 ## Business Use-Cases
 - Stamp "Confidential" or "Draft" across contracts, NDAs and reports before they leave the company.
